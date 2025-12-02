@@ -1,0 +1,745 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CC8CB91F2EDF4C78009DD7D4 /* Blocklow Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = CC8CB91E2EDF4C78009DD7D4 /* Blocklow Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CC8CB9092EDF4C78009DD7D4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CC8CB8E42EDF4C76009DD7D4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CC8CB8EB2EDF4C76009DD7D4;
+			remoteInfo = Blocklow;
+		};
+		CC8CB9132EDF4C78009DD7D4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CC8CB8E42EDF4C76009DD7D4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CC8CB8EB2EDF4C76009DD7D4;
+			remoteInfo = Blocklow;
+		};
+		CC8CB9202EDF4C78009DD7D4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CC8CB8E42EDF4C76009DD7D4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CC8CB91D2EDF4C78009DD7D4;
+			remoteInfo = "Blocklow Extension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		CC8CB93E2EDF4C78009DD7D4 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				CC8CB91F2EDF4C78009DD7D4 /* Blocklow Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		CC8CB8EC2EDF4C76009DD7D4 /* Blocklow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Blocklow.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC8CB9082EDF4C78009DD7D4 /* BlocklowTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BlocklowTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC8CB9122EDF4C78009DD7D4 /* BlocklowUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BlocklowUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC8CB91E2EDF4C78009DD7D4 /* Blocklow Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Blocklow Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		CC8CB9382EDF4C78009DD7D4 /* Exceptions for "Blocklow Extension" folder in "Blocklow Extension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = CC8CB91D2EDF4C78009DD7D4 /* Blocklow Extension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		CC8CB8EE2EDF4C76009DD7D4 /* Blocklow */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Blocklow;
+			sourceTree = "<group>";
+		};
+		CC8CB90B2EDF4C78009DD7D4 /* BlocklowTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BlocklowTests;
+			sourceTree = "<group>";
+		};
+		CC8CB9152EDF4C78009DD7D4 /* BlocklowUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BlocklowUITests;
+			sourceTree = "<group>";
+		};
+		CC8CB9222EDF4C78009DD7D4 /* Blocklow Extension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				CC8CB9382EDF4C78009DD7D4 /* Exceptions for "Blocklow Extension" folder in "Blocklow Extension" target */,
+			);
+			explicitFolders = (
+				Resources/_locales,
+				Resources/images,
+			);
+			path = "Blocklow Extension";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CC8CB8E92EDF4C76009DD7D4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC8CB9052EDF4C78009DD7D4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC8CB90F2EDF4C78009DD7D4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC8CB91B2EDF4C78009DD7D4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CC8CB8E32EDF4C76009DD7D4 = {
+			isa = PBXGroup;
+			children = (
+				CC8CB8EE2EDF4C76009DD7D4 /* Blocklow */,
+				CC8CB90B2EDF4C78009DD7D4 /* BlocklowTests */,
+				CC8CB9152EDF4C78009DD7D4 /* BlocklowUITests */,
+				CC8CB9222EDF4C78009DD7D4 /* Blocklow Extension */,
+				CC8CB8ED2EDF4C76009DD7D4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CC8CB8ED2EDF4C76009DD7D4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CC8CB8EC2EDF4C76009DD7D4 /* Blocklow.app */,
+				CC8CB9082EDF4C78009DD7D4 /* BlocklowTests.xctest */,
+				CC8CB9122EDF4C78009DD7D4 /* BlocklowUITests.xctest */,
+				CC8CB91E2EDF4C78009DD7D4 /* Blocklow Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CC8CB8EB2EDF4C76009DD7D4 /* Blocklow */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CC8CB93F2EDF4C78009DD7D4 /* Build configuration list for PBXNativeTarget "Blocklow" */;
+			buildPhases = (
+				CC8CB8E82EDF4C76009DD7D4 /* Sources */,
+				CC8CB8E92EDF4C76009DD7D4 /* Frameworks */,
+				CC8CB8EA2EDF4C76009DD7D4 /* Resources */,
+				CC8CB93E2EDF4C78009DD7D4 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CC8CB9212EDF4C78009DD7D4 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CC8CB8EE2EDF4C76009DD7D4 /* Blocklow */,
+			);
+			name = Blocklow;
+			packageProductDependencies = (
+			);
+			productName = Blocklow;
+			productReference = CC8CB8EC2EDF4C76009DD7D4 /* Blocklow.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CC8CB9072EDF4C78009DD7D4 /* BlocklowTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CC8CB9422EDF4C78009DD7D4 /* Build configuration list for PBXNativeTarget "BlocklowTests" */;
+			buildPhases = (
+				CC8CB9042EDF4C78009DD7D4 /* Sources */,
+				CC8CB9052EDF4C78009DD7D4 /* Frameworks */,
+				CC8CB9062EDF4C78009DD7D4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CC8CB90A2EDF4C78009DD7D4 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CC8CB90B2EDF4C78009DD7D4 /* BlocklowTests */,
+			);
+			name = BlocklowTests;
+			packageProductDependencies = (
+			);
+			productName = BlocklowTests;
+			productReference = CC8CB9082EDF4C78009DD7D4 /* BlocklowTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		CC8CB9112EDF4C78009DD7D4 /* BlocklowUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CC8CB9452EDF4C78009DD7D4 /* Build configuration list for PBXNativeTarget "BlocklowUITests" */;
+			buildPhases = (
+				CC8CB90E2EDF4C78009DD7D4 /* Sources */,
+				CC8CB90F2EDF4C78009DD7D4 /* Frameworks */,
+				CC8CB9102EDF4C78009DD7D4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CC8CB9142EDF4C78009DD7D4 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CC8CB9152EDF4C78009DD7D4 /* BlocklowUITests */,
+			);
+			name = BlocklowUITests;
+			packageProductDependencies = (
+			);
+			productName = BlocklowUITests;
+			productReference = CC8CB9122EDF4C78009DD7D4 /* BlocklowUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		CC8CB91D2EDF4C78009DD7D4 /* Blocklow Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CC8CB9392EDF4C78009DD7D4 /* Build configuration list for PBXNativeTarget "Blocklow Extension" */;
+			buildPhases = (
+				CC8CB91A2EDF4C78009DD7D4 /* Sources */,
+				CC8CB91B2EDF4C78009DD7D4 /* Frameworks */,
+				CC8CB91C2EDF4C78009DD7D4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CC8CB9222EDF4C78009DD7D4 /* Blocklow Extension */,
+			);
+			name = "Blocklow Extension";
+			packageProductDependencies = (
+			);
+			productName = "Blocklow Extension";
+			productReference = CC8CB91E2EDF4C78009DD7D4 /* Blocklow Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CC8CB8E42EDF4C76009DD7D4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					CC8CB8EB2EDF4C76009DD7D4 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					CC8CB9072EDF4C78009DD7D4 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = CC8CB8EB2EDF4C76009DD7D4;
+					};
+					CC8CB9112EDF4C78009DD7D4 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = CC8CB8EB2EDF4C76009DD7D4;
+					};
+					CC8CB91D2EDF4C78009DD7D4 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+				};
+			};
+			buildConfigurationList = CC8CB8E72EDF4C76009DD7D4 /* Build configuration list for PBXProject "Blocklow" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CC8CB8E32EDF4C76009DD7D4;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CC8CB8ED2EDF4C76009DD7D4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CC8CB8EB2EDF4C76009DD7D4 /* Blocklow */,
+				CC8CB9072EDF4C78009DD7D4 /* BlocklowTests */,
+				CC8CB9112EDF4C78009DD7D4 /* BlocklowUITests */,
+				CC8CB91D2EDF4C78009DD7D4 /* Blocklow Extension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CC8CB8EA2EDF4C76009DD7D4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC8CB9062EDF4C78009DD7D4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC8CB9102EDF4C78009DD7D4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC8CB91C2EDF4C78009DD7D4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CC8CB8E82EDF4C76009DD7D4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC8CB9042EDF4C78009DD7D4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC8CB90E2EDF4C78009DD7D4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC8CB91A2EDF4C78009DD7D4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CC8CB90A2EDF4C78009DD7D4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CC8CB8EB2EDF4C76009DD7D4 /* Blocklow */;
+			targetProxy = CC8CB9092EDF4C78009DD7D4 /* PBXContainerItemProxy */;
+		};
+		CC8CB9142EDF4C78009DD7D4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CC8CB8EB2EDF4C76009DD7D4 /* Blocklow */;
+			targetProxy = CC8CB9132EDF4C78009DD7D4 /* PBXContainerItemProxy */;
+		};
+		CC8CB9212EDF4C78009DD7D4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CC8CB91D2EDF4C78009DD7D4 /* Blocklow Extension */;
+			targetProxy = CC8CB9202EDF4C78009DD7D4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		CC8CB93A2EDF4C78009DD7D4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "Blocklow Extension/Blocklow_Extension.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 878PHD5NQ4;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Blocklow Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Blocklow Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ShortsBlocker.Whitlow.Blocklow.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		CC8CB93B2EDF4C78009DD7D4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "Blocklow Extension/Blocklow_Extension.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 878PHD5NQ4;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Blocklow Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Blocklow Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ShortsBlocker.Whitlow.Blocklow.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		CC8CB93C2EDF4C78009DD7D4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CC8CB93D2EDF4C78009DD7D4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		CC8CB9402EDF4C78009DD7D4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Blocklow/Blocklow.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 878PHD5NQ4;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Blocklow;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ShortsBlocker.Whitlow.Blocklow;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		CC8CB9412EDF4C78009DD7D4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Blocklow/Blocklow.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 878PHD5NQ4;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Blocklow;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ShortsBlocker.Whitlow.Blocklow;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		CC8CB9432EDF4C78009DD7D4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 878PHD5NQ4;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ShortsBlocker.Whitlow.BlocklowTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Blocklow.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Blocklow";
+			};
+			name = Debug;
+		};
+		CC8CB9442EDF4C78009DD7D4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 878PHD5NQ4;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ShortsBlocker.Whitlow.BlocklowTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Blocklow.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Blocklow";
+			};
+			name = Release;
+		};
+		CC8CB9462EDF4C78009DD7D4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 878PHD5NQ4;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ShortsBlocker.Whitlow.BlocklowUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Blocklow;
+			};
+			name = Debug;
+		};
+		CC8CB9472EDF4C78009DD7D4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 878PHD5NQ4;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ShortsBlocker.Whitlow.BlocklowUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Blocklow;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CC8CB8E72EDF4C76009DD7D4 /* Build configuration list for PBXProject "Blocklow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CC8CB93C2EDF4C78009DD7D4 /* Debug */,
+				CC8CB93D2EDF4C78009DD7D4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CC8CB9392EDF4C78009DD7D4 /* Build configuration list for PBXNativeTarget "Blocklow Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CC8CB93A2EDF4C78009DD7D4 /* Debug */,
+				CC8CB93B2EDF4C78009DD7D4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CC8CB93F2EDF4C78009DD7D4 /* Build configuration list for PBXNativeTarget "Blocklow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CC8CB9402EDF4C78009DD7D4 /* Debug */,
+				CC8CB9412EDF4C78009DD7D4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CC8CB9422EDF4C78009DD7D4 /* Build configuration list for PBXNativeTarget "BlocklowTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CC8CB9432EDF4C78009DD7D4 /* Debug */,
+				CC8CB9442EDF4C78009DD7D4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CC8CB9452EDF4C78009DD7D4 /* Build configuration list for PBXNativeTarget "BlocklowUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CC8CB9462EDF4C78009DD7D4 /* Debug */,
+				CC8CB9472EDF4C78009DD7D4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CC8CB8E42EDF4C76009DD7D4 /* Project object */;
+}
